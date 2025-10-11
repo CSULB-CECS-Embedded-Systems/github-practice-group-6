@@ -135,6 +135,7 @@ Add your name and favorite Bay Area sports team below. Each person should add ON
 <!-- Students: Add your name on a new line below. DO NOT delete other students' names! -->
 Nicholai Agdeppa - [lakers]
 Ayleen Perez - [lakers]
+Stephanie Lee - [49s i guess]
 - 
 
 ---
